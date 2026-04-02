@@ -1,0 +1,14 @@
+[
+  {
+    "doctor_id": "DOC001",
+    "name": "Dr. A. Sharma",
+    "email": "doctor1@example.com",
+    "password": "doc123"
+  },
+  {
+    "doctor_id": "DOC002",
+    "name": "Dr. R. Mehta",
+    "email": "doctor2@example.com",
+    "password": "doc123"
+  }
+]
